@@ -1,0 +1,26 @@
+{
+  "name": "ip_utils",
+  "namespace": "gaspardkirira",
+  "version": "0.1.0",
+  "type": "header-only",
+  "include": "include",
+  "license": "MIT",
+  "description": "Utilities for parsing, validating, and manipulating IPv4 and IPv6 addresses in modern C++.",
+  "keywords": [
+    "cpp",
+    "ip",
+    "ipv4",
+    "ipv6",
+    "network",
+    "address-parsing",
+    "header-only",
+    "vix"
+  ],
+  "repository": "https://github.com/Gaspardkirira/ip_utils",
+  "authors": [
+    {
+      "name": "Gaspard Kirira",
+      "github": "Gaspardkirira"
+    }
+  ]
+}
